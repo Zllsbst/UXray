@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Accessibility Violations Page</title>
+</head>
+<body style="background-color: #ffffff;">
+  <h1>Violations Page</h1>
+
+  <!-- Low contrast violation -->
+  <p style="color: #cccccc; background-color: #ffffff;">This text has very poor contrast against the white background.</p>
+
+  <!-- Image without alt violation -->
+  <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'></svg>" />
+
+  <!-- Input without label violation -->
+  <input type="text" name="unlabeled-input" />
+</body>
+</html>

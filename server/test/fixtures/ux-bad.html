@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>UX Bad Fixture</title>
+  <style>
+    body { margin: 0; padding: 13px 7px; }
+    .spacer { height: 1400px; margin-bottom: 27px; padding: 11px; }
+    .tiny a { display: inline-block; width: 14px; height: 14px; font-size: 8px; margin: 1px; }
+    input { border: 1px solid #eeeeee; background: #ffffff; padding: 5px 9px; margin: 3px; }
+    .c1 { color: #d11a1a; } .c2 { color: #1a8f1a; } .c3 { color: #1a1ad1; }
+    .c4 { color: #d1d11a; } .c5 { color: #d11ad1; } .c6 { color: #1ad1d1; } .c7 { color: #f08000; }
+    .wide { width: 700px; }
+  </style>
+</head>
+<body>
+  <p class="c1">Kırmızı</p><p class="c2">Yeşil</p><p class="c3">Mavi</p><p class="c4">Sarı</p>
+  <p class="c5">Mor</p><p class="c6">Turkuaz</p><p class="c7">Turuncu</p>
+  <div class="tiny"><a href="#a">a</a><a href="#b">b</a><a href="#c">c</a><a href="#d">d</a></div>
+  <div class="wide">Geniş</div>
+  <form novalidate>
+    <input name="email" type="text" placeholder="E-posta" required>
+    <input name="telefon" type="text" aria-label="Telefon">
+  </form>
+  <div class="spacer"></div>
+  <h1>Başlık çok aşağıda</h1>
+  <script>
+    // Block the main thread for 400 ms after the first paint.
+    requestAnimationFrame(() =>
+      setTimeout(() => {
+        const end = Date.now() + 400;
+        while (Date.now() < end) { /* busy */ }
+      }, 0),
+    );
+  </script>
+</body>
+</html>

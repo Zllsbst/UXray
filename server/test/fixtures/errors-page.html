@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Errors Fixture Page</title>
+</head>
+<body>
+  <h1>Errors Fixture Page</h1>
+
+  <!-- Console error script -->
+  <script>
+    console.error("Critical JS runtime error in fixture");
+  </script>
+
+  <!-- 404 Image Request -->
+  <img src="/missing-image-404.png" alt="Missing resource" />
+
+  <!-- Working link -->
+  <a href="/simple.html">Working Link</a>
+
+  <!-- Broken link (404) -->
+  <a href="/broken-target-link">Broken Link</a>
+
+  <!-- Ignored links -->
+  <a href="#anchor">Ignored Hash</a>
+  <a href="mailto:info@example.com">Ignored Mailto</a>
+  <a href="tel:+123456789">Ignored Tel</a>
+  <a href="javascript:void(0)">Ignored JS</a>
+</body>
+</html>

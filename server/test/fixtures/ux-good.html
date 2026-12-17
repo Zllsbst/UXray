@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UX Good Fixture</title>
+  <style>
+    body { margin: 0; padding: 16px 24px; color: #1a1a1a; background: #ffffff; }
+    p { margin: 0 0 16px; }
+    .field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+    input { border: 1px solid #555555; padding: 8px 16px; min-height: 48px; }
+    .cta { background: #1f4fd8; color: #ffffff; border: 0; padding: 8px 24px; min-height: 48px; }
+    @media (prefers-color-scheme: dark) { body { background: #111111; color: #eeeeee; } }
+  </style>
+</head>
+<body>
+  <h1>Kolay randevu</h1>
+  <p>Bu sayfa birkaç alanla randevu almanızı sağlar. Bilgileriniz yalnızca randevu için kullanılır ve kimseyle paylaşılmaz.</p>
+  <form>
+    <div class="field">
+      <label for="name">Ad soyad</label>
+      <input id="name" name="name" autocomplete="name" required>
+    </div>
+    <div class="field">
+      <label for="email">E-posta</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <button class="cta" type="submit">Randevu al</button>
+  </form>
+</body>
+</html>

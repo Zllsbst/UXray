@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bad Typography Fixture</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      line-height: 1;
+      margin: 0;
+      padding: 0;
+    }
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 14px;
+    }
+    h4 {
+      font-family: 'Courier New', monospace;
+      font-size: 12px;
+    }
+    p {
+      font-family: 'Times New Roman', serif;
+      font-size: 10px;
+      line-height: 1;
+      width: 1200px;
+    }
+    .custom-font {
+      font-family: Verdana, sans-serif;
+      font-size: 8px;
+    }
+    .tiny-btn {
+      width: 12px;
+      height: 12px;
+      display: inline-block;
+      padding: 0;
+      font-size: 8px;
+    }
+    .wide-overflow {
+      width: 800px;
+      height: 20px;
+      background: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skipped heading: no h1, starts with h2 then skips to h4 -->
+  <h2>Skipped Level Heading</h2>
+  <h4>Deep Subheading Without H3</h4>
+
+  <!-- Bad line-height, tiny font size, wide line length -->
+  <p>
+    This paragraph has a tiny 10px font size, line-height 1.0, and an enormous line length that forces readers to strain their eyes and scroll horizontally across the screen. It keeps going well past two hundred and forty characters so that the text really wraps inside the very wide box and the estimated line length is measured.
+  </p>
+
+  <!-- 5th font family, <12px text -->
+  <div class="custom-font">
+    Very small 8px text in fifth font family.
+  </div>
+
+  <!-- Touch targets < 24x24 px -->
+  <button class="tiny-btn" type="button">X</button>
+  <a href="#bad" class="tiny-btn">Y</a>
+
+  <!-- Mobile overflow element -->
+  <div class="wide-overflow">Wide overflowing banner</div>
+</body>
+</html>
